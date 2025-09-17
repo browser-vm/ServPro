@@ -1,4 +1,5 @@
-import React, { useCallback, useState } from 'react'
+import * as React from 'react'
+import { useCallback, useState } from 'react'
 import { Upload, File, X } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 

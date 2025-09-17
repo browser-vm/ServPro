@@ -1,4 +1,4 @@
-import React, { useState, useCallback } from 'react'
+import { useState, useCallback } from 'react'
 import { v4 as uuidv4 } from 'uuid'
 import { FileDropZone } from './components/FileDropZone'
 import { PeerStatus } from './components/PeerStatus'
@@ -13,7 +13,7 @@ interface FileItem {
   status: 'pending' | 'uploading' | 'completed' | 'error'
 }
 
-function App(): React.ReactElement {
+function App(): JSX.Element {
   console.log('App component: Starting render')
   
   const [selectedFiles, setSelectedFiles] = useState<FileItem[]>([])
