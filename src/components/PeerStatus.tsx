@@ -1,4 +1,4 @@
-import React from 'react'
+import * as React from 'react'
 import { Users, Wifi, WifiOff, Clock, CheckCircle, AlertCircle } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 
